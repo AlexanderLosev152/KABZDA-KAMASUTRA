@@ -4,8 +4,10 @@ import { Footer } from './components/Footer/Footer';
 import { Header } from './components/Header/Header';
 import { NavBar } from './components/NavBar/NavBar';
 
+import { posts } from './data/posts';
+
 import LOGO from '/public/vite.svg';
-import IMG from '/public/reka.jpg';
+import CONTENT_IMG from '/public/reka.jpg';
 
 export const App = () => {
 	const title = 'KABZDA SOCIAL';
@@ -15,7 +17,7 @@ export const App = () => {
 			<Header logo={LOGO} alt={title} title={title} />
 			<main className='main'>
 				<NavBar />
-				<Content img={IMG} alt={title} />
+				<Content img={CONTENT_IMG} alt={title} posts={posts} />
 			</main>
 			<Footer />
 		</div>
