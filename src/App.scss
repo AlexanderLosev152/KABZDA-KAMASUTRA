@@ -1,0 +1,47 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+a {
+	text-decoration: none;
+	color: inherit;
+}
+
+li {
+	list-style: none;
+}
+
+button {
+	border: none;
+	background: none;
+	cursor: pointer;
+}
+
+img {
+	display: block;
+	width: 100%;
+}
+
+body {
+	font-family: 'Arial', sans-serif;
+}
+.app {
+	display: grid;
+	gap: 1rem;
+}
+.container {
+	width: min(1200px, 100% - 2rem);
+	margin-inline: auto;
+}
+.main {
+	display: grid;
+	grid-template-columns: 200px 1fr;
+	gap: 1rem;
+}
+
+.bg {
+	background: #0aff02;
+	padding: 1rem;
+}
