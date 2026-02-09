@@ -1,0 +1,9 @@
+.dialogs {
+	display: grid;
+	grid-template-columns: 2fr 10fr;
+}
+
+.users {
+	display: grid;
+	gap: 1rem;
+}
