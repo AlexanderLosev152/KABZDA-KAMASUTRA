@@ -1,18 +1,25 @@
+import { Dialog } from '../../components/Dialog/Dialog';
+import { Message } from '../../components/Message/Message';
+
+import { dialogs } from '../../data/dialogs';
+import { messages } from '../../data/messages';
+
 import styles from './style.module.scss';
 
 export const Dialogs = () => {
-	return (<div className={styles.dialogs}>
-		<ul className={styles.users}>
-			<li>Дима</li>
-			<li>Андрей</li>
-			<li>Света</li>
-			<li>Саша</li>
-			<li>Виктор</li>
-			<li>Валера</li>
-		</ul>
+	return (
+		<div className={styles.dialogs}>
+			<ul className={styles.users}>
+				{dialogs.map((dialog, index) => (
+					<Dialog key={index} name={dialog.name} />
+				))}
+			</ul>
 
-		<ul className={styles.messages}>
-			<li>Сообщение</li>
-		</ul>
-	</div>);
+			<ul className={styles.messages}>
+				{messages.map((message, index) => (
+					<Message key={index} message={message.message} />
+				))}
+			</ul>
+		</div>
+	); 
 };

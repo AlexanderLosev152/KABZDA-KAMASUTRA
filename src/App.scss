@@ -34,13 +34,13 @@ body {
 }
 
 .container {
-	width: min(1200px, 100% - 2rem);
+	width: min(75rem, 100% - 2rem);
 	margin-inline: auto;
 }
 
 .main {
 	display: grid;
-	grid-template-columns: 200px 1fr;
+	grid-template-columns: 2fr 8fr;
 	gap: 1rem;
 }
 
