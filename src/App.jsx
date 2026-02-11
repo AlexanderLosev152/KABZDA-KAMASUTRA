@@ -32,6 +32,8 @@ export const App = () => {
 				</div>
 			</main>
 			<Footer />
-		</div> 
+		</div>
 	);
 };
+
+// lesson26
